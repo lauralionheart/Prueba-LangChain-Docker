@@ -1,0 +1,15 @@
+# .gitignore
+
+# Archivos de Python
+__pycache__/
+*.pyc
+
+# Entornos Virtuales
+venv/
+.venv/
+
+# Docker
+# Opcional: si generas logs o grandes archivos temporales.
+
+# Claves Secretas (¡Lo más importante!)
+.env
